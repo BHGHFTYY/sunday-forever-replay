@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T02:06:40.822351+00:00",
+  "fetched_at": "2026-11-29T03:56:21.547847+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -12069,7 +12069,7 @@
     "13744": {
       "name": "Cameron Ross",
       "position": "WR",
-      "team": null
+      "team": "KC"
     },
     "12868": {
       "name": "Montrell Johnson",
@@ -20979,7 +20979,7 @@
     "7946": {
       "name": "Jack Stoll",
       "position": "TE",
-      "team": "SF"
+      "team": "LAR"
     },
     "669": {
       "name": "Arian Foster",
@@ -27264,7 +27264,7 @@
     "6268": {
       "name": "Matthew Wright",
       "position": "K",
-      "team": null
+      "team": "TEN"
     },
     "3439": {
       "name": "Jake Brendel",
@@ -30739,7 +30739,7 @@
     "12997": {
       "name": "Wyatt Bowles",
       "position": "OL",
-      "team": null
+      "team": "LAR"
     },
     "3486": {
       "name": "Chris Brown",
@@ -41194,7 +41194,7 @@
     "13965": {
       "name": "Kenneth Harris",
       "position": "CB",
-      "team": "IND"
+      "team": null
     },
     "11615": {
       "name": "Ainias Smith",
