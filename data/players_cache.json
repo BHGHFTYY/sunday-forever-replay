@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T21:32:40.642782+00:00",
+  "fetched_at": "2026-12-04T00:52:55.148387+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -4139,7 +4139,7 @@
     "12155": {
       "name": "Nate Lynn",
       "position": "DL",
-      "team": null
+      "team": "NYJ"
     },
     "1353": {
       "name": "Mike Gillislee",
@@ -12149,7 +12149,7 @@
     "11823": {
       "name": "C.J. Hanson",
       "position": "OG",
-      "team": null
+      "team": "CHI"
     },
     "8268": {
       "name": "Lewis Cine",
@@ -15639,7 +15639,7 @@
     "6659": {
       "name": "Craig Reynolds",
       "position": "RB",
-      "team": null
+      "team": "TB"
     },
     "5573": {
       "name": "Greer Martini",
@@ -18009,7 +18009,7 @@
     "5048": {
       "name": "Isaac Yiadom",
       "position": "CB",
-      "team": null
+      "team": "CHI"
     },
     "6361": {
       "name": "Raphael Leonard",
@@ -18884,7 +18884,7 @@
     "13680": {
       "name": "Bishop Fitzgerald",
       "position": "DB",
-      "team": null
+      "team": "PIT"
     },
     "12843": {
       "name": "Trey Rucker",
@@ -20044,7 +20044,7 @@
     "5057": {
       "name": "Tyquan Lewis",
       "position": "DE",
-      "team": null
+      "team": "DET"
     },
     "4689": {
       "name": "Jamal Carter",
@@ -23289,7 +23289,7 @@
     "871": {
       "name": "Von Miller",
       "position": "LB",
-      "team": null
+      "team": "NYG"
     },
     "7616": {
       "name": "Kai Locksley",
@@ -25879,7 +25879,7 @@
     "12125": {
       "name": "Mark Perry",
       "position": "DB",
-      "team": null
+      "team": "SEA"
     },
     "1696": {
       "name": "Brandon Williams",
@@ -28584,7 +28584,7 @@
     "13923": {
       "name": "Joshua Pitsenberger",
       "position": "RB",
-      "team": "HOU"
+      "team": null
     },
     "510": {
       "name": "Koa Misi",
@@ -29104,7 +29104,7 @@
     "12457": {
       "name": "Jaydon Blue",
       "position": "RB",
-      "team": null
+      "team": "PHI"
     },
     "7659": {
       "name": "Tre'von Moehrig",
@@ -35159,7 +35159,7 @@
     "7077": {
       "name": "Jacob Bobenmoyer",
       "position": "LS",
-      "team": null
+      "team": "SEA"
     },
     "2977": {
       "name": "Collin Rahrig",
@@ -41104,7 +41104,7 @@
     "11780": {
       "name": "Elijah Klein",
       "position": "OG",
-      "team": "DET"
+      "team": "DAL"
     },
     "2040": {
       "name": "Scott Simonson",
@@ -43769,7 +43769,7 @@
     "10908": {
       "name": "BJ Ojulari",
       "position": "DE",
-      "team": null
+      "team": "MIA"
     },
     "12995": {
       "name": "Tyreem Powell",
@@ -44139,7 +44139,7 @@
     "9489": {
       "name": "Justin Shorter",
       "position": "WR",
-      "team": null
+      "team": "PHI"
     },
     "13395": {
       "name": "Keldric Faulk",
@@ -48009,7 +48009,7 @@
     "11350": {
       "name": "Mohamoud Diabate",
       "position": "LB",
-      "team": null
+      "team": "GB"
     },
     "7715": {
       "name": "Cam Bynum",
@@ -48684,7 +48684,7 @@
     "11851": {
       "name": "Carter Bradley",
       "position": "QB",
-      "team": null
+      "team": "JAX"
     },
     "8837": {
       "name": "Marcel Dabo",
@@ -50369,7 +50369,7 @@
     "12920": {
       "name": "Dean Clark",
       "position": "DB",
-      "team": null
+      "team": "PHI"
     },
     "3184": {
       "name": "William Jackson",
@@ -52524,7 +52524,7 @@
     "8901": {
       "name": "Ja'Marcus Ingram",
       "position": "CB",
-      "team": null
+      "team": "HOU"
     },
     "13863": {
       "name": "Murvin Kenion",
@@ -59494,7 +59494,7 @@
     "6806": {
       "name": "J.K. Dobbins",
       "position": "RB",
-      "team": "DEN"
+      "team": null
     },
     "3944": {
       "name": "Khaynin Mosley-Smith",
@@ -59677,9 +59677,9 @@
       "team": null
     },
     "6828": {
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "position": "RB",
-      "team": null
+      "team": "PHI"
     },
     "12027": {
       "name": "Michael Novitsky",
@@ -60844,7 +60844,7 @@
     "8397": {
       "name": "Juanyeh Thomas",
       "position": "DB",
-      "team": null
+      "team": "DAL"
     },
     "13412": {
       "name": "Kendrick Law",
