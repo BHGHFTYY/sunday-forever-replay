@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T00:52:55.148387+00:00",
+  "fetched_at": "2026-12-05T01:38:50.655596+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -5419,7 +5419,7 @@
     "11007": {
       "name": "Bryce Baringer",
       "position": "P",
-      "team": null
+      "team": "NYG"
     },
     "11571": {
       "name": "Isaiah Davis",
@@ -6339,7 +6339,7 @@
     "7816": {
       "name": "Jason Pinnock",
       "position": "CB",
-      "team": null
+      "team": "GB"
     },
     "13688": {
       "name": "Jordan Crook",
@@ -20044,7 +20044,7 @@
     "5057": {
       "name": "Tyquan Lewis",
       "position": "DE",
-      "team": "DET"
+      "team": null
     },
     "4689": {
       "name": "Jamal Carter",
@@ -55874,7 +55874,7 @@
     "11065": {
       "name": "Adrian Martinez",
       "position": "QB",
-      "team": "SEA"
+      "team": null
     },
     "13787": {
       "name": "Tahj Chambers",
