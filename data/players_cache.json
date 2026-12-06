@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T01:38:50.655596+00:00",
+  "fetched_at": "2026-12-06T07:11:04.268215+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -24034,7 +24034,7 @@
     "13928": {
       "name": "Geno VanDeMark",
       "position": "OL",
-      "team": "NYG"
+      "team": null
     },
     "8700": {
       "name": "Savon Scarver",
@@ -31464,7 +31464,7 @@
     "8569": {
       "name": "Arron Mosby",
       "position": "LB",
-      "team": "GB"
+      "team": null
     },
     "3367": {
       "name": "Kavon Frazier",
