@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T07:46:39.781723+00:00",
+  "fetched_at": "2026-12-08T08:40:48.215837+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -2419,7 +2419,7 @@
     "13142": {
       "name": "J.R. Singleton",
       "position": "DL",
-      "team": null
+      "team": "KC"
     },
     "12832": {
       "name": "Blayne Taylor",
@@ -5914,7 +5914,7 @@
     "11931": {
       "name": "Austin Reed",
       "position": "QB",
-      "team": null
+      "team": "BAL"
     },
     "7713": {
       "name": "Jaelon Darden",
@@ -20289,7 +20289,7 @@
     "6847": {
       "name": "Devin Duvernay",
       "position": "WR",
-      "team": null
+      "team": "BAL"
     },
     "14071": {
       "name": "Grant Finley",
@@ -33494,7 +33494,7 @@
     "11018": {
       "name": "Christian Braswell",
       "position": "DB",
-      "team": "PHI"
+      "team": "NO"
     },
     "1252": {
       "name": "Jeris Pendleton",
@@ -33679,7 +33679,7 @@
     "12384": {
       "name": "Kingsley Eguakun",
       "position": "OL",
-      "team": null
+      "team": "ARI"
     },
     "14039": {
       "name": "Mante Morrow",
@@ -59494,7 +59494,7 @@
     "6806": {
       "name": "J.K. Dobbins",
       "position": "RB",
-      "team": null
+      "team": "JAX"
     },
     "3944": {
       "name": "Khaynin Mosley-Smith",

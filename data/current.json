@@ -1,8 +1,8 @@
 {
   "league_name": "Sunday Forever",
   "my_roster_id": 2,
-  "generated_at": "2026-12-07T23:41:59+00:00",
-  "latest_week": 13,
+  "generated_at": "2026-12-08T08:40:48+00:00",
+  "latest_week": 14,
   "weeks": {
     "1": {
       "my_team_name": "The Heart of The Sahara",
@@ -94,6 +94,13 @@
       "opponent_roster_id": 3,
       "snapshot_count": 5,
       "file": "data/snapshots_week13.json"
+    },
+    "14": {
+      "my_team_name": "Vision 2030 FC",
+      "opponent_team_name": "Cum",
+      "opponent_roster_id": 4,
+      "snapshot_count": 1,
+      "file": "data/snapshots_week14.json"
     }
   }
 }
