@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T08:40:48.215837+00:00",
+  "fetched_at": "2026-12-09T10:59:45.824505+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -294,7 +294,7 @@
     "13132": {
       "name": "JJ Roberts",
       "position": "DB",
-      "team": "TB"
+      "team": null
     },
     "3561": {
       "name": "Bryce Williams",
@@ -3409,7 +3409,7 @@
     "12844": {
       "name": "Ricky Barber",
       "position": "DT",
-      "team": null
+      "team": "WAS"
     },
     "364": {
       "name": "Ryan Mundy",
@@ -5419,7 +5419,7 @@
     "11007": {
       "name": "Bryce Baringer",
       "position": "P",
-      "team": "NYG"
+      "team": "LAR"
     },
     "11571": {
       "name": "Isaiah Davis",
@@ -14289,7 +14289,7 @@
     "7599": {
       "name": "Jermar Jefferson",
       "position": "RB",
-      "team": "ARI"
+      "team": null
     },
     "2346": {
       "name": "Devin Funchess",
@@ -15589,7 +15589,7 @@
     "4771": {
       "name": "Greg Van Roten",
       "position": "OG",
-      "team": null
+      "team": "NE"
     },
     "7833": {
       "name": "Isaiahh Loudermilk",
@@ -24034,7 +24034,7 @@
     "13928": {
       "name": "Geno VanDeMark",
       "position": "OL",
-      "team": null
+      "team": "NYG"
     },
     "8700": {
       "name": "Savon Scarver",
@@ -27244,7 +27244,7 @@
     "3357": {
       "name": "Brandon Allen",
       "position": "QB",
-      "team": null
+      "team": "NE"
     },
     "1816": {
       "name": "Cyril Richardson",
@@ -28459,7 +28459,7 @@
     "5894": {
       "name": "Germaine Pratt",
       "position": "LB",
-      "team": null
+      "team": "CLE"
     },
     "13427": {
       "name": "Diego Pavia",
@@ -29044,7 +29044,7 @@
     "13025": {
       "name": "Easton Kilty",
       "position": "OL",
-      "team": "NO"
+      "team": "IND"
     },
     "8351": {
       "name": "Drake Jackson",
@@ -29104,7 +29104,7 @@
     "12457": {
       "name": "Jaydon Blue",
       "position": "RB",
-      "team": "PHI"
+      "team": null
     },
     "7659": {
       "name": "Tre'von Moehrig",
@@ -31394,7 +31394,7 @@
     "12451": {
       "name": "Elliott Brown",
       "position": "LB",
-      "team": "ARI"
+      "team": null
     },
     "4568": {
       "name": "Woody Baron",
@@ -31464,7 +31464,7 @@
     "8569": {
       "name": "Arron Mosby",
       "position": "LB",
-      "team": null
+      "team": "NE"
     },
     "3367": {
       "name": "Kavon Frazier",
@@ -35829,7 +35829,7 @@
     "11774": {
       "name": "Trevor Keegan",
       "position": "OL",
-      "team": null
+      "team": "TB"
     },
     "2301": {
       "name": "Al Louis-Jean",
@@ -36724,7 +36724,7 @@
     "14058": {
       "name": "Malick Meiga",
       "position": "WR",
-      "team": null
+      "team": "MIA"
     },
     "8458": {
       "name": "Dylan Parham",
@@ -42279,7 +42279,7 @@
     "4018": {
       "name": "Joe Mixon",
       "position": "RB",
-      "team": null
+      "team": "SEA"
     },
     "11692": {
       "name": "Mike Hall Jr.",
@@ -43304,7 +43304,7 @@
     "12607": {
       "name": "Jamon Johnson",
       "position": "LB",
-      "team": null
+      "team": "MIA"
     },
     "8602": {
       "name": "Danny Davis",
@@ -44079,7 +44079,7 @@
     "11582": {
       "name": "Carson Steele",
       "position": "RB",
-      "team": null
+      "team": "PHI"
     },
     "6839": {
       "name": "Jaylon Johnson",
@@ -49464,7 +49464,7 @@
     "12037": {
       "name": "Reddy Steward",
       "position": "CB",
-      "team": null
+      "team": "NYJ"
     },
     "11333": {
       "name": "Mark Milton",
@@ -49509,7 +49509,7 @@
     "13208": {
       "name": "Kyrese Rowan",
       "position": "WR",
-      "team": null
+      "team": "NO"
     },
     "4342": {
       "name": "Quincy Adeboyejo",
@@ -49799,7 +49799,7 @@
     "11440": {
       "name": "Art Green",
       "position": "CB",
-      "team": null
+      "team": "NYG"
     },
     "4329": {
       "name": "Chris Muller",
@@ -50114,7 +50114,7 @@
     "7559": {
       "name": "Ihmir Smith-Marsette",
       "position": "WR",
-      "team": null
+      "team": "BAL"
     },
     "11536": {
       "name": "Milton Wright",
@@ -54534,7 +54534,7 @@
     "13630": {
       "name": "Evan Svoboda",
       "position": "TE",
-      "team": null
+      "team": "NO"
     },
     "136": {
       "name": "Will Montgomery",
@@ -56287,9 +56287,9 @@
       "team": null
     },
     "12826": {
-      "name": "Ulysses Bentley",
+      "name": "Ulysses Bentley IV",
       "position": "RB",
-      "team": null
+      "team": "CLE"
     },
     "8794": {
       "name": "Roderick Perry",
@@ -57079,7 +57079,7 @@
     "13652": {
       "name": "Jalen Hunt",
       "position": "DL",
-      "team": null
+      "team": "NO"
     },
     "13602": {
       "name": "Jack Strand",
@@ -58754,7 +58754,7 @@
     "13879": {
       "name": "Jameson Geers",
       "position": "TE",
-      "team": null
+      "team": "MIA"
     },
     "2217": {
       "name": "Robert Herron",
