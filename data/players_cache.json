@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T10:59:45.824505+00:00",
+  "fetched_at": "2026-12-10T14:14:25.175025+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -294,7 +294,7 @@
     "13132": {
       "name": "JJ Roberts",
       "position": "DB",
-      "team": null
+      "team": "TB"
     },
     "3561": {
       "name": "Bryce Williams",
@@ -3924,7 +3924,7 @@
     "8321": {
       "name": "Tariq Castro-Fields",
       "position": "DB",
-      "team": null
+      "team": "PHI"
     },
     "13599": {
       "name": "Kyron Drones",
@@ -7929,7 +7929,7 @@
     "13585": {
       "name": "Evan Beerntsen",
       "position": "OL",
-      "team": null
+      "team": "HOU"
     },
     "7930": {
       "name": "Raymond Johnson",
@@ -8099,7 +8099,7 @@
     "7849": {
       "name": "Charles Snowden",
       "position": "LB",
-      "team": "ATL"
+      "team": null
     },
     "7857": {
       "name": "Anthony Hines",
@@ -9904,7 +9904,7 @@
     "13058": {
       "name": "Cam Horsley",
       "position": "DT",
-      "team": null
+      "team": "TEN"
     },
     "399": {
       "name": "Larry English",
@@ -10074,7 +10074,7 @@
     "10981": {
       "name": "Colby Sorsdal",
       "position": "OL",
-      "team": "NO"
+      "team": null
     },
     "6410": {
       "name": "Brian Wallace",
@@ -19359,7 +19359,7 @@
     "8285": {
       "name": "Josh Ross",
       "position": "LB",
-      "team": null
+      "team": "SEA"
     },
     "672": {
       "name": "Donald Washington",
@@ -20749,7 +20749,7 @@
     "1088": {
       "name": "Kelvin Beachum",
       "position": "OL",
-      "team": null
+      "team": "DET"
     },
     "6906": {
       "name": "Antonio Gandy-Golden",
@@ -24739,7 +24739,7 @@
     "8654": {
       "name": "Timmy Horne",
       "position": "DT",
-      "team": null
+      "team": "SF"
     },
     "8171": {
       "name": "Kyle Philips",
@@ -29629,7 +29629,7 @@
     "11805": {
       "name": "Jamal Hill",
       "position": "LB",
-      "team": "JAX"
+      "team": "ATL"
     },
     "12983": {
       "name": "Brock Lampe",
@@ -29639,7 +29639,7 @@
     "13961": {
       "name": "Henry Lutovsky",
       "position": "OG",
-      "team": "TB"
+      "team": null
     },
     "5610": {
       "name": "Evan Brown",
@@ -30114,7 +30114,7 @@
     "12071": {
       "name": "Gabe Hall",
       "position": "DT",
-      "team": "PHI"
+      "team": null
     },
     "8335": {
       "name": "Kolby Harvell-Peel",
@@ -30664,7 +30664,7 @@
     "1407": {
       "name": "Chris Hubbard",
       "position": "T",
-      "team": null
+      "team": "DET"
     },
     "8288": {
       "name": "Christopher Hinton",
@@ -32159,7 +32159,7 @@
     "7830": {
       "name": "Shaun Wade",
       "position": "CB",
-      "team": null
+      "team": "PHI"
     },
     "13085": {
       "name": "Kole Taylor",
@@ -32604,7 +32604,7 @@
     "14032": {
       "name": "Xavier Holmes",
       "position": "DL",
-      "team": "NE"
+      "team": null
     },
     "1392": {
       "name": "Margus Hunt",
@@ -33624,7 +33624,7 @@
     "10897": {
       "name": "Tyrique Stevenson Sr.",
       "position": "CB",
-      "team": "CHI"
+      "team": null
     },
     "11500": {
       "name": "Jaylon Thomas",
@@ -38284,7 +38284,7 @@
     "13638": {
       "name": "Jay'Viar Suggs",
       "position": "DT",
-      "team": "NO"
+      "team": null
     },
     "3843": {
       "name": "Kyrie Wilson",
@@ -38744,7 +38744,7 @@
     "8491": {
       "name": "Austin Deculus",
       "position": "T",
-      "team": null
+      "team": "HOU"
     },
     "5706": {
       "name": "Jeremi Hall",
@@ -38909,7 +38909,7 @@
     "13054": {
       "name": "Junior Tafuna",
       "position": "DT",
-      "team": "HOU"
+      "team": null
     },
     "4218": {
       "name": "Trent Taylor",
@@ -40039,7 +40039,7 @@
     "7878": {
       "name": "Milo Eifler",
       "position": "LB",
-      "team": null
+      "team": "SF"
     },
     "8780": {
       "name": "Clarence Hicks",
@@ -42409,7 +42409,7 @@
     "12057": {
       "name": "Maema Njongmeta",
       "position": "LB",
-      "team": null
+      "team": "JAX"
     },
     "12190": {
       "name": "Jason Bean",
@@ -44139,7 +44139,7 @@
     "9489": {
       "name": "Justin Shorter",
       "position": "WR",
-      "team": "PHI"
+      "team": null
     },
     "13395": {
       "name": "Keldric Faulk",
@@ -46629,7 +46629,7 @@
     "10991": {
       "name": "KJ Henry",
       "position": "DE",
-      "team": "PIT"
+      "team": null
     },
     "11430": {
       "name": "Jeremy Banks",
@@ -48114,7 +48114,7 @@
     "11160": {
       "name": "Nick Whiteside",
       "position": "CB",
-      "team": "DET"
+      "team": null
     },
     "12667": {
       "name": "Smael Mondon Jr.",
@@ -52784,7 +52784,7 @@
     "6796": {
       "name": "Mekhi Becton Sr.",
       "position": "OT",
-      "team": "GB"
+      "team": null
     },
     "1044": {
       "name": "Cordy Glenn",
@@ -54802,7 +54802,7 @@
       "team": "WAS"
     },
     "13970": {
-      "name": "Riley Wilson",
+      "name": "Riley Wilson III",
       "position": "LB",
       "team": "ARI"
     },
@@ -54934,7 +54934,7 @@
     "13034": {
       "name": "Tyrone Broden",
       "position": "WR",
-      "team": null
+      "team": "SEA"
     },
     "292": {
       "name": "Stephen Bowen",
@@ -56044,7 +56044,7 @@
     "13806": {
       "name": "Matt Lauter",
       "position": "TE",
-      "team": "NO"
+      "team": null
     },
     "11411": {
       "name": "Robert Cooper",
@@ -57124,7 +57124,7 @@
     "8926": {
       "name": "Xavier Newman-Johnson",
       "position": "OL",
-      "team": "NE"
+      "team": null
     },
     "3667": {
       "name": "Sharrod Neasman",
@@ -60629,7 +60629,7 @@
     "10999": {
       "name": "Josh Hayes",
       "position": "CB",
-      "team": "TB"
+      "team": null
     },
     "2438": {
       "name": "Mark Glowinski",
