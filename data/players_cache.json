@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T14:14:25.175025+00:00",
+  "fetched_at": "2026-12-11T14:49:39.760448+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -384,7 +384,7 @@
     "12887": {
       "name": "Joshua Gray",
       "position": "OL",
-      "team": "IND"
+      "team": null
     },
     "5592": {
       "name": "Tejan Koroma",
@@ -3474,7 +3474,7 @@
     "12877": {
       "name": "Brandon Johnson",
       "position": "DB",
-      "team": "TB"
+      "team": null
     },
     "8119": {
       "name": "Jahan Dotson",
@@ -3609,7 +3609,7 @@
     "11145": {
       "name": "Tanner Brown",
       "position": "K",
-      "team": null
+      "team": "NO"
     },
     "4697": {
       "name": "Khalid Abdullah",
@@ -8099,7 +8099,7 @@
     "7849": {
       "name": "Charles Snowden",
       "position": "LB",
-      "team": null
+      "team": "ATL"
     },
     "7857": {
       "name": "Anthony Hines",
@@ -25879,7 +25879,7 @@
     "12125": {
       "name": "Mark Perry",
       "position": "DB",
-      "team": "SEA"
+      "team": null
     },
     "1696": {
       "name": "Brandon Williams",
@@ -30114,7 +30114,7 @@
     "12071": {
       "name": "Gabe Hall",
       "position": "DT",
-      "team": null
+      "team": "PHI"
     },
     "8335": {
       "name": "Kolby Harvell-Peel",
@@ -33624,7 +33624,7 @@
     "10897": {
       "name": "Tyrique Stevenson Sr.",
       "position": "CB",
-      "team": null
+      "team": "MIA"
     },
     "11500": {
       "name": "Jaylon Thomas",
@@ -38909,7 +38909,7 @@
     "13054": {
       "name": "Junior Tafuna",
       "position": "DT",
-      "team": null
+      "team": "MIA"
     },
     "4218": {
       "name": "Trent Taylor",
@@ -46629,7 +46629,7 @@
     "10991": {
       "name": "KJ Henry",
       "position": "DE",
-      "team": null
+      "team": "PIT"
     },
     "11430": {
       "name": "Jeremy Banks",
@@ -51354,7 +51354,7 @@
     "4390": {
       "name": "Matt Haack",
       "position": "P",
-      "team": null
+      "team": "SEA"
     },
     "2194": {
       "name": "Trai Turner",
@@ -53074,7 +53074,7 @@
     "12269": {
       "name": "Brandon Codrington",
       "position": "DB",
-      "team": "SF"
+      "team": null
     },
     "4030": {
       "name": "Reuben Foster",
@@ -60629,7 +60629,7 @@
     "10999": {
       "name": "Josh Hayes",
       "position": "CB",
-      "team": null
+      "team": "TB"
     },
     "2438": {
       "name": "Mark Glowinski",
