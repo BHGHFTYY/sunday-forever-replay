@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T14:49:39.760448+00:00",
+  "fetched_at": "2026-12-13T01:54:50.065820+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -3454,7 +3454,7 @@
     "11345": {
       "name": "Chris Smith",
       "position": "DL",
-      "team": "MIA"
+      "team": "TEN"
     },
     "12937": {
       "name": "Keith Cooper Jr.",
@@ -9904,7 +9904,7 @@
     "13058": {
       "name": "Cam Horsley",
       "position": "DT",
-      "team": "TEN"
+      "team": null
     },
     "399": {
       "name": "Larry English",
@@ -19359,7 +19359,7 @@
     "8285": {
       "name": "Josh Ross",
       "position": "LB",
-      "team": "SEA"
+      "team": null
     },
     "672": {
       "name": "Donald Washington",
@@ -48114,7 +48114,7 @@
     "11160": {
       "name": "Nick Whiteside",
       "position": "CB",
-      "team": null
+      "team": "DET"
     },
     "12667": {
       "name": "Smael Mondon Jr.",
@@ -53074,7 +53074,7 @@
     "12269": {
       "name": "Brandon Codrington",
       "position": "DB",
-      "team": null
+      "team": "SF"
     },
     "4030": {
       "name": "Reuben Foster",
@@ -58874,7 +58874,7 @@
     "12103": {
       "name": "Jordan Miller",
       "position": "DT",
-      "team": "DEN"
+      "team": null
     },
     "583": {
       "name": "Brandon Graham",
@@ -59779,7 +59779,7 @@
     "10988": {
       "name": "Cameron Mitchell",
       "position": "DB",
-      "team": "IND"
+      "team": null
     },
     "4494": {
       "name": "Alonzo Moore",
