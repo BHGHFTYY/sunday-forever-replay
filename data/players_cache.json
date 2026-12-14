@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T01:54:50.065820+00:00",
+  "fetched_at": "2026-12-14T13:47:48.514628+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -9049,7 +9049,7 @@
     "11035": {
       "name": "Jordon Riley",
       "position": "DL",
-      "team": "GB"
+      "team": null
     },
     "5137": {
       "name": "Richie James",
@@ -16009,7 +16009,7 @@
     "13603": {
       "name": "Gregory Desrosiers Jr.",
       "position": "RB",
-      "team": "NYG"
+      "team": null
     },
     "8936": {
       "name": "Tyrell Ford",
@@ -16959,7 +16959,7 @@
     "6802": {
       "name": "A.J. Epenesa",
       "position": "DE",
-      "team": "PHI"
+      "team": null
     },
     "13311": {
       "name": "Chris Bell",
@@ -40039,7 +40039,7 @@
     "7878": {
       "name": "Milo Eifler",
       "position": "LB",
-      "team": "SF"
+      "team": null
     },
     "8780": {
       "name": "Clarence Hicks",
@@ -43424,7 +43424,7 @@
     "12860": {
       "name": "Theo Wease Jr.",
       "position": "WR",
-      "team": "LAC"
+      "team": null
     },
     "3122": {
       "name": "Ken Zampese",
@@ -51134,7 +51134,7 @@
     "6947": {
       "name": "K'Von Wallace",
       "position": "DB",
-      "team": "BAL"
+      "team": null
     },
     "13235": {
       "name": "Tyson Russell",
@@ -51354,7 +51354,7 @@
     "4390": {
       "name": "Matt Haack",
       "position": "P",
-      "team": "SEA"
+      "team": null
     },
     "2194": {
       "name": "Trai Turner",
