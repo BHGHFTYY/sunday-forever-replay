@@ -1,0 +1,244 @@
+[
+  {
+    "timestamp": "2026-12-15T07:28:12+00:00",
+    "week": 15,
+    "my": {
+      "roster_id": 2,
+      "team_name": "Vision 2030 FC",
+      "points": 0.0,
+      "lineup": [
+        {
+          "slot": "QB",
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "11632",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
+          "points": 0.0
+        },
+        {
+          "slot": "TE",
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE",
+          "points": 0.0
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "points": 0.0
+        },
+        {
+          "slot": "K",
+          "player_id": "13545",
+          "name": "Trey Smack",
+          "position": "K",
+          "team": "GB",
+          "points": 0.0
+        },
+        {
+          "slot": "DL",
+          "player_id": "13377",
+          "name": "Arvell Reese",
+          "position": "LB",
+          "team": "NYG",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "6056",
+          "name": "Dre Greenlaw",
+          "position": "LB",
+          "team": "SF",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "5843",
+          "name": "Devin Bush",
+          "position": "LB",
+          "team": "CHI",
+          "points": 0.0
+        },
+        {
+          "slot": "DB",
+          "player_id": "11682",
+          "name": "Cole Bishop",
+          "position": "DB",
+          "team": "BUF",
+          "points": 0.0
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "7841",
+          "name": "Jamien Sherwood",
+          "position": "LB",
+          "team": "NYJ",
+          "points": 0.0
+        }
+      ]
+    },
+    "opp": {
+      "roster_id": 8,
+      "team_name": "Tank Commander",
+      "points": 0.0,
+      "lineup": [
+        {
+          "slot": "QB",
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "13279",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "team": "TEN",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "13296",
+          "name": "Caleb Douglas",
+          "position": "WR",
+          "team": "MIA",
+          "points": 0.0
+        },
+        {
+          "slot": "TE",
+          "player_id": "9482",
+          "name": "Michael Mayer",
+          "position": "TE",
+          "team": "LV",
+          "points": 0.0
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "points": 0.0
+        },
+        {
+          "slot": "K",
+          "player_id": "7839",
+          "name": "Evan McPherson",
+          "position": "K",
+          "team": "CIN",
+          "points": 0.0
+        },
+        {
+          "slot": "DL",
+          "player_id": "6868",
+          "name": "DJ Wonnum",
+          "position": "DE",
+          "team": "DET",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "11727",
+          "name": "Payton Wilson",
+          "position": "LB",
+          "team": "PIT",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "11470",
+          "name": "Drake Thomas",
+          "position": "LB",
+          "team": "SEA",
+          "points": 0.0
+        },
+        {
+          "slot": "DB",
+          "player_id": "10891",
+          "name": "Devon Witherspoon",
+          "position": "DB",
+          "team": "SEA",
+          "points": 0.0
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "8659",
+          "name": "Nate Landman",
+          "position": "LB",
+          "team": "LAR",
+          "points": 0.0
+        }
+      ]
+    }
+  }
+]
