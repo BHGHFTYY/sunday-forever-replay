@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T13:47:48.514628+00:00",
+  "fetched_at": "2026-12-15T19:22:53.780586+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -474,7 +474,7 @@
     "12739": {
       "name": "Tommy Akingbesote",
       "position": "DT",
-      "team": null
+      "team": "NE"
     },
     "13479": {
       "name": "Kyle Louis",
@@ -2053,7 +2053,7 @@
     },
     "1370": {
       "name": "William Campbell",
-      "position": "G",
+      "position": "RB",
       "team": null
     },
     "3482": {
@@ -2404,7 +2404,7 @@
     "11855": {
       "name": "Amari Gainer",
       "position": "LB",
-      "team": "MIA"
+      "team": null
     },
     "8391": {
       "name": "Dominique Robinson",
@@ -16009,7 +16009,7 @@
     "13603": {
       "name": "Gregory Desrosiers Jr.",
       "position": "RB",
-      "team": null
+      "team": "LAC"
     },
     "8936": {
       "name": "Tyrell Ford",
@@ -19359,7 +19359,7 @@
     "8285": {
       "name": "Josh Ross",
       "position": "LB",
-      "team": null
+      "team": "MIN"
     },
     "672": {
       "name": "Donald Washington",
@@ -26904,7 +26904,7 @@
     "11325": {
       "name": "Reese Taylor",
       "position": "CB",
-      "team": null
+      "team": "BUF"
     },
     "3938": {
       "name": "Zamir Carlis",
@@ -36309,7 +36309,7 @@
     "13519": {
       "name": "DeMonte Capehart",
       "position": "DT",
-      "team": "TB"
+      "team": null
     },
     "13875": {
       "name": "Sean Brown",
@@ -37164,7 +37164,7 @@
     "8857": {
       "name": "Kader Kohou",
       "position": "CB",
-      "team": "BUF"
+      "team": null
     },
     "10223": {
       "name": "Eric Gray",
@@ -41124,7 +41124,7 @@
     "12790": {
       "name": "John Bullock",
       "position": "LB",
-      "team": null
+      "team": "HOU"
     },
     "5866": {
       "name": "Deionte Thompson",
@@ -44674,7 +44674,7 @@
     "2327": {
       "name": "Bud Dupree",
       "position": "LB",
-      "team": "LAC"
+      "team": null
     },
     "8521": {
       "name": "Faion Hicks",
@@ -50114,7 +50114,7 @@
     "7559": {
       "name": "Ihmir Smith-Marsette",
       "position": "WR",
-      "team": "BAL"
+      "team": null
     },
     "11536": {
       "name": "Milton Wright",
@@ -53544,7 +53544,7 @@
     "7664": {
       "name": "Christian Barmore",
       "position": "DT",
-      "team": "NE"
+      "team": null
     },
     "5978": {
       "name": "Emeke Egbule",
@@ -55104,7 +55104,7 @@
     "12851": {
       "name": "Rivaldo Fairweather",
       "position": "TE",
-      "team": null
+      "team": "CHI"
     },
     "1158": {
       "name": "Kellen Moore",
@@ -55389,7 +55389,7 @@
     "12069": {
       "name": "Gottlieb Ayedze",
       "position": "T",
-      "team": null
+      "team": "MIA"
     },
     "1728": {
       "name": "Ben Garland",
