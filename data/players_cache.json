@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T19:50:09.126536+00:00",
+  "fetched_at": "2026-12-17T20:42:37.842698+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -2114,7 +2114,7 @@
     "8116": {
       "name": "Pierre Strong Jr.",
       "position": "RB",
-      "team": null
+      "team": "PIT"
     },
     "2518": {
       "name": "Hayes Pullard",
@@ -3474,7 +3474,7 @@
     "12877": {
       "name": "Brandon Johnson",
       "position": "DB",
-      "team": null
+      "team": "LAR"
     },
     "8119": {
       "name": "Jahan Dotson",
@@ -3609,7 +3609,7 @@
     "11145": {
       "name": "Tanner Brown",
       "position": "K",
-      "team": "NO"
+      "team": null
     },
     "4697": {
       "name": "Khalid Abdullah",
@@ -10074,7 +10074,7 @@
     "10981": {
       "name": "Colby Sorsdal",
       "position": "OL",
-      "team": null
+      "team": "DET"
     },
     "6410": {
       "name": "Brian Wallace",
@@ -25114,7 +25114,7 @@
     "13829": {
       "name": "David Blay Jr.",
       "position": "DT",
-      "team": null
+      "team": "TB"
     },
     "11792": {
       "name": "Will Reichard",
@@ -25514,7 +25514,7 @@
     "12054": {
       "name": "Jimmy Ciarlo",
       "position": "LB",
-      "team": "TEN"
+      "team": null
     },
     "7925": {
       "name": "Jerome Johnson",
@@ -32384,7 +32384,7 @@
     "12115": {
       "name": "Dell Pettus",
       "position": "DB",
-      "team": null
+      "team": "BUF"
     },
     "2558": {
       "name": "A.J. Tarpley",
@@ -39054,7 +39054,7 @@
     "11455": {
       "name": "Anthony Kendall",
       "position": "CB",
-      "team": null
+      "team": "IND"
     },
     "3385": {
       "name": "Daniel Braverman",
@@ -45304,7 +45304,7 @@
     "11052": {
       "name": "Jaylon Jones",
       "position": "DB",
-      "team": null
+      "team": "TEN"
     },
     "8739": {
       "name": "Keir Thomas",
@@ -49914,7 +49914,7 @@
     "7115": {
       "name": "Charlie Heck",
       "position": "T",
-      "team": null
+      "team": "DET"
     },
     "2244": {
       "name": "Kareem Martin",
@@ -52164,7 +52164,7 @@
     "11766": {
       "name": "Jarvis Brownlee Jr.",
       "position": "DB",
-      "team": null
+      "team": "NYG"
     },
     "4644": {
       "name": "Travis Rudolph",
@@ -57009,7 +57009,7 @@
     "13827": {
       "name": "Tanner Arkin",
       "position": "TE",
-      "team": "NE"
+      "team": "GB"
     },
     "1680": {
       "name": "Justin Tuggle",
@@ -58874,7 +58874,7 @@
     "12103": {
       "name": "Jordan Miller",
       "position": "DT",
-      "team": null
+      "team": "DEN"
     },
     "583": {
       "name": "Brandon Graham",
