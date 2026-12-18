@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T20:42:37.842698+00:00",
+  "fetched_at": "2026-12-18T23:53:45.867103+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -609,7 +609,7 @@
     "11439": {
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": "LAC"
+      "team": null
     },
     "11282": {
       "name": "Johnny King",
@@ -3609,7 +3609,7 @@
     "11145": {
       "name": "Tanner Brown",
       "position": "K",
-      "team": null
+      "team": "NO"
     },
     "4697": {
       "name": "Khalid Abdullah",
@@ -13684,7 +13684,7 @@
     "11898": {
       "name": "Matthew Hayball",
       "position": "P",
-      "team": null
+      "team": "ATL"
     },
     "12277": {
       "name": "John Matocha",
@@ -52979,7 +52979,7 @@
     "5230": {
       "name": "Michael Badgley",
       "position": "K",
-      "team": null
+      "team": "PIT"
     },
     "12921": {
       "name": "Leander Wiegand",
