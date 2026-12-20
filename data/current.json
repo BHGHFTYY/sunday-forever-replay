@@ -1,7 +1,7 @@
 {
   "league_name": "Sunday Forever",
   "my_roster_id": 2,
-  "generated_at": "2026-12-20T01:13:09+00:00",
+  "generated_at": "2026-12-20T04:42:32+00:00",
   "latest_week": 15,
   "weeks": {
     "1": {
@@ -106,7 +106,7 @@
       "my_team_name": "Vision 2030 FC",
       "opponent_team_name": "Jacob1234D",
       "opponent_roster_id": 9,
-      "snapshot_count": 4,
+      "snapshot_count": 5,
       "file": "data/snapshots_week15.json"
     }
   }
