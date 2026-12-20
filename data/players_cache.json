@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T23:53:45.867103+00:00",
+  "fetched_at": "2026-12-20T01:13:09.399689+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -609,7 +609,7 @@
     "11439": {
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": null
+      "team": "LAC"
     },
     "11282": {
       "name": "Johnny King",
@@ -18884,7 +18884,7 @@
     "13680": {
       "name": "Bishop Fitzgerald",
       "position": "DB",
-      "team": "PIT"
+      "team": null
     },
     "12843": {
       "name": "Trey Rucker",
@@ -20769,7 +20769,7 @@
     "4148": {
       "name": "Carl Lawson",
       "position": "DE",
-      "team": "IND"
+      "team": null
     },
     "464": {
       "name": "Thomas Gafford",
@@ -52489,7 +52489,7 @@
     "12035": {
       "name": "Jamree Kromah",
       "position": "DL",
-      "team": null
+      "team": "CHI"
     },
     "3570": {
       "name": "Brandon Ross",
@@ -57079,7 +57079,7 @@
     "13652": {
       "name": "Jalen Hunt",
       "position": "DL",
-      "team": "NO"
+      "team": null
     },
     "13602": {
       "name": "Jack Strand",
@@ -57959,7 +57959,7 @@
     "12889": {
       "name": "Beaux Collins",
       "position": "WR",
-      "team": "ATL"
+      "team": null
     },
     "8325": {
       "name": "Arnold Ebiketie",
@@ -60724,7 +60724,7 @@
     "7922": {
       "name": "Riley Patterson",
       "position": "K",
-      "team": "BAL"
+      "team": null
     },
     "4093": {
       "name": "Marcus Maye",
