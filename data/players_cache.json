@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T01:13:09.399689+00:00",
+  "fetched_at": "2026-12-21T01:40:26.274570+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -3789,7 +3789,7 @@
     "5893": {
       "name": "C.J. Gardner-Johnson",
       "position": "DB",
-      "team": null
+      "team": "CHI"
     },
     "3540": {
       "name": "Jamaal Jones",
@@ -13684,7 +13684,7 @@
     "11898": {
       "name": "Matthew Hayball",
       "position": "P",
-      "team": "ATL"
+      "team": null
     },
     "12277": {
       "name": "John Matocha",
@@ -19729,7 +19729,7 @@
     "12741": {
       "name": "Garrett Dellinger",
       "position": "OG",
-      "team": "TEN"
+      "team": null
     },
     "8724": {
       "name": "Devin Hafford",
@@ -20594,7 +20594,7 @@
     "12575": {
       "name": "Seth McLaughlin",
       "position": "OL",
-      "team": "DET"
+      "team": null
     },
     "3553": {
       "name": "Johnny Maxey",
@@ -21744,7 +21744,7 @@
     "6177": {
       "name": "Khalen Saunders",
       "position": "DT",
-      "team": "DEN"
+      "team": null
     },
     "8338": {
       "name": "Myron Tagovailoa-Amosa",
@@ -39389,7 +39389,7 @@
     "13101": {
       "name": "Gage Larvadain",
       "position": "WR",
-      "team": "BAL"
+      "team": null
     },
     "13953": {
       "name": "Nate Evans",
@@ -53419,7 +53419,7 @@
     "11019": {
       "name": "Erick Hallett II",
       "position": "DB",
-      "team": "TEN"
+      "team": null
     },
     "11309": {
       "name": "Trey Dean",
