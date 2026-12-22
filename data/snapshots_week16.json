@@ -1,0 +1,244 @@
+[
+  {
+    "timestamp": "2026-12-22T06:29:30+00:00",
+    "week": 16,
+    "my": {
+      "roster_id": 2,
+      "team_name": "Vision 2030 FC",
+      "points": 0.0,
+      "lineup": [
+        {
+          "slot": "QB",
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "11632",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ",
+          "points": 0.0
+        },
+        {
+          "slot": "TE",
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE",
+          "points": 0.0
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "points": 0.0
+        },
+        {
+          "slot": "K",
+          "player_id": "13545",
+          "name": "Trey Smack",
+          "position": "K",
+          "team": "GB",
+          "points": 0.0
+        },
+        {
+          "slot": "DL",
+          "player_id": "13377",
+          "name": "Arvell Reese",
+          "position": "LB",
+          "team": "NYG",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "6056",
+          "name": "Dre Greenlaw",
+          "position": "LB",
+          "team": "SF",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "10923",
+          "name": "Dorian Williams",
+          "position": "LB",
+          "team": "BUF",
+          "points": 0.0
+        },
+        {
+          "slot": "DB",
+          "player_id": "11682",
+          "name": "Cole Bishop",
+          "position": "DB",
+          "team": "BUF",
+          "points": 0.0
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "7841",
+          "name": "Jamien Sherwood",
+          "position": "LB",
+          "team": "NYJ",
+          "points": 0.0
+        }
+      ]
+    },
+    "opp": {
+      "roster_id": 1,
+      "team_name": "The Busy Boys ",
+      "points": 0.0,
+      "lineup": [
+        {
+          "slot": "QB",
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "points": 0.0
+        },
+        {
+          "slot": "RB",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "7547",
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "team": "DET",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "points": 0.0
+        },
+        {
+          "slot": "WR",
+          "player_id": "6794",
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN",
+          "points": 0.0
+        },
+        {
+          "slot": "TE",
+          "player_id": "8131",
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG",
+          "points": 0.0
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "points": 0.0
+        },
+        {
+          "slot": "K",
+          "player_id": "11792",
+          "name": "Will Reichard",
+          "position": "K",
+          "team": "MIN",
+          "points": 0.0
+        },
+        {
+          "slot": "DL",
+          "player_id": "4070",
+          "name": "T.J. Watt",
+          "position": "LB",
+          "team": "PIT",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "13379",
+          "name": "Josiah Trotter",
+          "position": "LB",
+          "team": "TB",
+          "points": 0.0
+        },
+        {
+          "slot": "LB",
+          "player_id": "8267",
+          "name": "Nakobe Dean",
+          "position": "LB",
+          "team": "LV",
+          "points": 0.0
+        },
+        {
+          "slot": "DB",
+          "player_id": "4081",
+          "name": "Budda Baker",
+          "position": "DB",
+          "team": "ARI",
+          "points": 0.0
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "6949",
+          "name": "Jordyn Brooks",
+          "position": "LB",
+          "team": "MIA",
+          "points": 0.0
+        }
+      ]
+    }
+  }
+]
