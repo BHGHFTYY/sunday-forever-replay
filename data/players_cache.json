@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:40:26.274570+00:00",
+  "fetched_at": "2026-12-22T01:54:25.320196+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -2112,7 +2112,7 @@
       "team": null
     },
     "8116": {
-      "name": "Pierre Strong Jr.",
+      "name": "Pierre Strong",
       "position": "RB",
       "team": "PIT"
     },
@@ -22779,7 +22779,7 @@
     "10966": {
       "name": "Robert Beal Jr.",
       "position": "LB",
-      "team": null
+      "team": "IND"
     },
     "11790": {
       "name": "Nathaniel Watson",
@@ -36634,7 +36634,7 @@
     "13962": {
       "name": "Cameron Dorner",
       "position": "WR",
-      "team": null
+      "team": "TEN"
     },
     "4904": {
       "name": "Kevin Stefanski",
@@ -60724,7 +60724,7 @@
     "7922": {
       "name": "Riley Patterson",
       "position": "K",
-      "team": null
+      "team": "WAS"
     },
     "4093": {
       "name": "Marcus Maye",
