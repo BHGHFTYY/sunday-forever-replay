@@ -1,7 +1,7 @@
 {
   "league_name": "Sunday Forever",
   "my_roster_id": 2,
-  "generated_at": "2026-12-23T05:47:03+00:00",
+  "generated_at": "2026-12-23T12:44:42+00:00",
   "latest_week": 16,
   "weeks": {
     "1": {
@@ -111,8 +111,8 @@
     },
     "16": {
       "my_team_name": "Vision 2030 FC",
-      "opponent_team_name": "The Busy Boys ",
-      "opponent_roster_id": 1,
+      "opponent_team_name": "Da G.O.A.T. \ud83d\udc10",
+      "opponent_roster_id": 5,
       "snapshot_count": 1,
       "file": "data/snapshots_week16.json"
     }
