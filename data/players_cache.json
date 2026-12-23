@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T01:54:25.320196+00:00",
+  "fetched_at": "2026-12-23T02:47:24.392621+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -5954,7 +5954,7 @@
     "7731": {
       "name": "Jay Tufele",
       "position": "DT",
-      "team": null
+      "team": "IND"
     },
     "8291": {
       "name": "Myjai Sanders",
@@ -6939,7 +6939,7 @@
     "8297": {
       "name": "Jeremiah Moon",
       "position": "LB",
-      "team": null
+      "team": "BAL"
     },
     "6358": {
       "name": "Kahlil Lewis",
@@ -7254,7 +7254,7 @@
     "7451": {
       "name": "Cam Gill",
       "position": "LB",
-      "team": null
+      "team": "BAL"
     },
     "5129": {
       "name": "Adonis Jennings",
@@ -8959,7 +8959,7 @@
     "8500": {
       "name": "John FitzPatrick",
       "position": "TE",
-      "team": "KC"
+      "team": null
     },
     "1538": {
       "name": "Ryan Schraeder",
@@ -9574,7 +9574,7 @@
     "10924": {
       "name": "Zacch Pickens",
       "position": "DL",
-      "team": "ATL"
+      "team": "DAL"
     },
     "8735": {
       "name": "Jairon McVea",
@@ -9904,7 +9904,7 @@
     "13058": {
       "name": "Cam Horsley",
       "position": "DT",
-      "team": null
+      "team": "ARI"
     },
     "399": {
       "name": "Larry English",
@@ -11894,7 +11894,7 @@
     "12282": {
       "name": "C.J. Ravenell",
       "position": "DL",
-      "team": "CAR"
+      "team": "IND"
     },
     "1094": {
       "name": "Mike Martin",
@@ -13059,7 +13059,7 @@
     "12124": {
       "name": "Isaiah Johnson",
       "position": "DB",
-      "team": null
+      "team": "CLE"
     },
     "7860": {
       "name": "Osirus Mitchell",
@@ -15964,7 +15964,7 @@
     "6158": {
       "name": "Oli Udoh",
       "position": "G",
-      "team": null
+      "team": "JAX"
     },
     "3951": {
       "name": "Justin Berger",
@@ -16344,7 +16344,7 @@
     "11798": {
       "name": "Zion Logue",
       "position": "DL",
-      "team": "CLE"
+      "team": "IND"
     },
     "726": {
       "name": "Tyler Polumbus",
@@ -16904,7 +16904,7 @@
     "13678": {
       "name": "Jack Pyburn",
       "position": "DE",
-      "team": "KC"
+      "team": "TB"
     },
     "13028": {
       "name": "Elliott Davison",
@@ -18149,7 +18149,7 @@
     "13640": {
       "name": "Alan Herron",
       "position": "OT",
-      "team": "NO"
+      "team": "MIA"
     },
     "4087": {
       "name": "Teez Tabor",
@@ -19729,7 +19729,7 @@
     "12741": {
       "name": "Garrett Dellinger",
       "position": "OG",
-      "team": null
+      "team": "TEN"
     },
     "8724": {
       "name": "Devin Hafford",
@@ -20594,7 +20594,7 @@
     "12575": {
       "name": "Seth McLaughlin",
       "position": "OL",
-      "team": null
+      "team": "DET"
     },
     "3553": {
       "name": "Johnny Maxey",
@@ -31669,7 +31669,7 @@
     "13854": {
       "name": "Malik Spencer",
       "position": "DB",
-      "team": null
+      "team": "WAS"
     },
     "3702": {
       "name": "Andy Jones",
@@ -32634,7 +32634,7 @@
     "13721": {
       "name": "Jack Dingle",
       "position": "LB",
-      "team": null
+      "team": "DEN"
     },
     "12450": {
       "name": "Tra Fluellen",
@@ -37169,7 +37169,7 @@
     "10223": {
       "name": "Eric Gray",
       "position": "RB",
-      "team": "IND"
+      "team": null
     },
     "7597": {
       "name": "Kenny Yeboah",
@@ -38284,7 +38284,7 @@
     "13638": {
       "name": "Jay'Viar Suggs",
       "position": "DT",
-      "team": null
+      "team": "CLE"
     },
     "3843": {
       "name": "Kyrie Wilson",
@@ -39389,7 +39389,7 @@
     "13101": {
       "name": "Gage Larvadain",
       "position": "WR",
-      "team": null
+      "team": "BAL"
     },
     "13953": {
       "name": "Nate Evans",
@@ -41639,7 +41639,7 @@
     "13980": {
       "name": "Parker Petersen",
       "position": "DT",
-      "team": null
+      "team": "CAR"
     },
     "2061": {
       "name": "Ben Gardner",
@@ -47064,7 +47064,7 @@
     "12922": {
       "name": "Ja'Markis Weston",
       "position": "DE",
-      "team": "CAR"
+      "team": null
     },
     "12938": {
       "name": "Jackson Meeks",
@@ -49799,7 +49799,7 @@
     "11440": {
       "name": "Art Green",
       "position": "CB",
-      "team": "NYG"
+      "team": "SF"
     },
     "4329": {
       "name": "Chris Muller",
@@ -53419,7 +53419,7 @@
     "11019": {
       "name": "Erick Hallett II",
       "position": "DB",
-      "team": null
+      "team": "TEN"
     },
     "11309": {
       "name": "Trey Dean",
@@ -54169,7 +54169,7 @@
     "6149": {
       "name": "Darius Slayton",
       "position": "WR",
-      "team": null
+      "team": "MIN"
     },
     "13248": {
       "name": "Christian Johnstone",
@@ -56239,7 +56239,7 @@
     "13966": {
       "name": "Jacob Rizy",
       "position": "OL",
-      "team": null
+      "team": "CHI"
     },
     "1978": {
       "name": "Tony Washington",
