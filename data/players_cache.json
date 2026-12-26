@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T12:41:01.426461+00:00",
+  "fetched_at": "2026-12-26T16:07:57.362523+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -13414,7 +13414,7 @@
     "8344": {
       "name": "Jonathan Ford",
       "position": "DL",
-      "team": "GB"
+      "team": null
     },
     "7285": {
       "name": "Donald Rutledge",
@@ -24784,7 +24784,7 @@
     "8220": {
       "name": "Sincere McCormick",
       "position": "RB",
-      "team": null
+      "team": "SEA"
     },
     "10956": {
       "name": "Dawand Jones",
@@ -37914,7 +37914,7 @@
     "6129": {
       "name": "Jerry Tillery",
       "position": "DT",
-      "team": "IND"
+      "team": null
     },
     "13899": {
       "name": "Amari McNeill",
@@ -41634,7 +41634,7 @@
     "12936": {
       "name": "Mason Miller",
       "position": "OL",
-      "team": "DET"
+      "team": null
     },
     "13980": {
       "name": "Parker Petersen",
