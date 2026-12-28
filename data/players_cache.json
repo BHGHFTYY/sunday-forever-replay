@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T16:51:54.286227+00:00",
+  "fetched_at": "2026-12-28T20:41:22.296581+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -3814,7 +3814,7 @@
     "7049": {
       "name": "Jauan Jennings",
       "position": "WR",
-      "team": null
+      "team": "WAS"
     },
     "2310": {
       "name": "Brandon Scherff",
@@ -8344,7 +8344,7 @@
     "6946": {
       "name": "Myles Bryant",
       "position": "DB",
-      "team": null
+      "team": "SEA"
     },
     "PIT": {
       "name": "Pittsburgh Steelers",
@@ -44674,7 +44674,7 @@
     "2327": {
       "name": "Bud Dupree",
       "position": "LB",
-      "team": null
+      "team": "CIN"
     },
     "8521": {
       "name": "Faion Hicks",
