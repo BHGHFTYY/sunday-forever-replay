@@ -1,8 +1,8 @@
 {
   "league_name": "Sunday Forever",
   "my_roster_id": 2,
-  "generated_at": "2026-12-29T03:16:45+00:00",
-  "latest_week": 16,
+  "generated_at": "2026-12-29T06:54:36+00:00",
+  "latest_week": 17,
   "weeks": {
     "1": {
       "my_team_name": "The Heart of The Sahara",
@@ -115,6 +115,13 @@
       "opponent_roster_id": 5,
       "snapshot_count": 10,
       "file": "data/snapshots_week16.json"
+    },
+    "17": {
+      "my_team_name": "Vision 2030 FC",
+      "opponent_team_name": "The Busy Boys ",
+      "opponent_roster_id": 1,
+      "snapshot_count": 1,
+      "file": "data/snapshots_week17.json"
     }
   }
 }
