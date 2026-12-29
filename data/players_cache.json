@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T20:41:22.296581+00:00",
+  "fetched_at": "2026-12-29T22:54:48.144582+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -3454,7 +3454,7 @@
     "11345": {
       "name": "Chris Smith",
       "position": "DL",
-      "team": null
+      "team": "CLE"
     },
     "12937": {
       "name": "Keith Cooper Jr.",
@@ -5884,7 +5884,7 @@
     "13400": {
       "name": "Justin Joly",
       "position": "TE",
-      "team": "MIA"
+      "team": "TEN"
     },
     "2642": {
       "name": "Houston Bates",
@@ -7054,7 +7054,7 @@
     "12955": {
       "name": "Sebastian Castro",
       "position": "DB",
-      "team": "PIT"
+      "team": null
     },
     "13826": {
       "name": "Caullin Lacy",
@@ -9559,7 +9559,7 @@
     "11173": {
       "name": "D'Shawn Jamison",
       "position": "CB",
-      "team": null
+      "team": "PIT"
     },
     "8913": {
       "name": "Caeveon Patton",
@@ -13414,7 +13414,7 @@
     "8344": {
       "name": "Jonathan Ford",
       "position": "DL",
-      "team": null
+      "team": "ATL"
     },
     "7285": {
       "name": "Donald Rutledge",
@@ -15579,7 +15579,7 @@
     "13679": {
       "name": "Jalen McMurray",
       "position": "CB",
-      "team": null
+      "team": "TEN"
     },
     "4820": {
       "name": "David Rivers",
@@ -17594,7 +17594,7 @@
     "5869": {
       "name": "Michael Jordan",
       "position": "G",
-      "team": "BAL"
+      "team": "JAX"
     },
     "4572": {
       "name": "Joe Jones",
@@ -23849,7 +23849,7 @@
     "7629": {
       "name": "Payton Turner",
       "position": "DE",
-      "team": "DET"
+      "team": null
     },
     "1724": {
       "name": "Rashad Ross",
@@ -25514,7 +25514,7 @@
     "12054": {
       "name": "Jimmy Ciarlo",
       "position": "LB",
-      "team": null
+      "team": "IND"
     },
     "7925": {
       "name": "Jerome Johnson",
@@ -25879,7 +25879,7 @@
     "12125": {
       "name": "Mark Perry",
       "position": "DB",
-      "team": null
+      "team": "MIA"
     },
     "1696": {
       "name": "Brandon Williams",
@@ -27159,7 +27159,7 @@
     "5222": {
       "name": "Jalen Davis",
       "position": "CB",
-      "team": null
+      "team": "CIN"
     },
     "7901": {
       "name": "Rico Bussey",
@@ -29592,9 +29592,9 @@
       "team": null
     },
     "13850": {
-      "name": "Octavian Smith",
+      "name": "Octavian Smith Jr.",
       "position": "WR",
-      "team": null
+      "team": "BAL"
     },
     "1865": {
       "name": "Jeremy Butler",
@@ -31394,7 +31394,7 @@
     "12451": {
       "name": "Elliott Brown",
       "position": "LB",
-      "team": null
+      "team": "ARI"
     },
     "4568": {
       "name": "Woody Baron",
@@ -31579,7 +31579,7 @@
     "13904": {
       "name": "Jacob De Jesus",
       "position": "WR",
-      "team": "SEA"
+      "team": null
     },
     "5162": {
       "name": "Reggie Bonnafon",
@@ -34634,7 +34634,7 @@
     "13809": {
       "name": "Nikhai Hill-Green",
       "position": "LB",
-      "team": null
+      "team": "LAR"
     },
     "11685": {
       "name": "Kamari Lassiter",
@@ -37914,7 +37914,7 @@
     "6129": {
       "name": "Jerry Tillery",
       "position": "DT",
-      "team": null
+      "team": "WAS"
     },
     "13899": {
       "name": "Amari McNeill",
@@ -40059,7 +40059,7 @@
     "11186": {
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "team": "MIA"
+      "team": null
     },
     "11302": {
       "name": "Maalik Hall",
@@ -40499,7 +40499,7 @@
     "12737": {
       "name": "Jay Toia",
       "position": "DT",
-      "team": null
+      "team": "ARI"
     },
     "5150": {
       "name": "Heath Harding",
@@ -46379,7 +46379,7 @@
     "11701": {
       "name": "Junior Colson",
       "position": "LB",
-      "team": "LAC"
+      "team": "PHI"
     },
     "7492": {
       "name": "Josh Norwood",
@@ -49624,7 +49624,7 @@
     "12196": {
       "name": "Jayden Price",
       "position": "CB",
-      "team": "NO"
+      "team": "MIA"
     },
     "334": {
       "name": "Andy Levitre",
@@ -49649,7 +49649,7 @@
     "5036": {
       "name": "Justin Reid",
       "position": "DB",
-      "team": null
+      "team": "KC"
     },
     "13326": {
       "name": "DT Sheffield",
@@ -52609,7 +52609,7 @@
     "13790": {
       "name": "Zelmar Vedder",
       "position": "DB",
-      "team": null
+      "team": "GB"
     },
     "1720": {
       "name": "Khiry Robinson",
@@ -53639,7 +53639,7 @@
     "4191": {
       "name": "Matt Milano",
       "position": "LB",
-      "team": null
+      "team": "CHI"
     },
     "5273": {
       "name": "Kamryn Pettway",
@@ -54124,7 +54124,7 @@
     "12975": {
       "name": "JJ Galbreath",
       "position": "TE",
-      "team": null
+      "team": "PIT"
     },
     "13257": {
       "name": "Xander Mueller",
@@ -54699,7 +54699,7 @@
     "11831": {
       "name": "Daijahn Anthony",
       "position": "DB",
-      "team": null
+      "team": "WAS"
     },
     "11587": {
       "name": "Player Invalid",
@@ -54914,7 +54914,7 @@
     "7943": {
       "name": "Zach Davidson",
       "position": "TE",
-      "team": null
+      "team": "BUF"
     },
     "7861": {
       "name": "Braylon Jones",
@@ -55874,7 +55874,7 @@
     "11065": {
       "name": "Adrian Martinez",
       "position": "QB",
-      "team": null
+      "team": "PHI"
     },
     "13787": {
       "name": "Tahj Chambers",
@@ -57959,7 +57959,7 @@
     "12889": {
       "name": "Beaux Collins",
       "position": "WR",
-      "team": null
+      "team": "PHI"
     },
     "8325": {
       "name": "Arnold Ebiketie",
@@ -58774,7 +58774,7 @@
     "12227": {
       "name": "Elias Neal",
       "position": "LB",
-      "team": null
+      "team": "NE"
     },
     "11137": {
       "name": "Dequan Jackson",
