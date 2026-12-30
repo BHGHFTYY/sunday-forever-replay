@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T22:54:48.144582+00:00",
+  "fetched_at": "2026-12-30T22:57:11.985314+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -5079,7 +5079,7 @@
     "7817": {
       "name": "Earnest Brown IV",
       "position": "DE",
-      "team": "CHI"
+      "team": null
     },
     "2282": {
       "name": "Fitzgerald Toussaint",
@@ -7054,7 +7054,7 @@
     "12955": {
       "name": "Sebastian Castro",
       "position": "DB",
-      "team": null
+      "team": "PIT"
     },
     "13826": {
       "name": "Caullin Lacy",
@@ -20084,7 +20084,7 @@
     "8143": {
       "name": "Jerome Ford",
       "position": "RB",
-      "team": "ARI"
+      "team": null
     },
     "6645": {
       "name": "Anthony Chesley",
@@ -22474,7 +22474,7 @@
     "12036": {
       "name": "Ian Wheeler",
       "position": "RB",
-      "team": "LAC"
+      "team": null
     },
     "5999": {
       "name": "D'Cota Dixon",
@@ -26854,7 +26854,7 @@
     "12164": {
       "name": "Curtis Jacobs",
       "position": "LB",
-      "team": null
+      "team": "GB"
     },
     "3989": {
       "name": "Gregg Williams",
@@ -27299,7 +27299,7 @@
     "11004": {
       "name": "Titus Leo",
       "position": "LB",
-      "team": null
+      "team": "SF"
     },
     "10229": {
       "name": "Rashee Rice",
@@ -30124,7 +30124,7 @@
     "12962": {
       "name": "Trevian Thomas",
       "position": "DB",
-      "team": null
+      "team": "NO"
     },
     "1081": {
       "name": "James-Michael Johnson",
@@ -31184,7 +31184,7 @@
     "12796": {
       "name": "Roman Parodie",
       "position": "CB",
-      "team": null
+      "team": "TB"
     },
     "99": {
       "name": "Allen Barbre",
@@ -34634,7 +34634,7 @@
     "13809": {
       "name": "Nikhai Hill-Green",
       "position": "LB",
-      "team": "LAR"
+      "team": "LAC"
     },
     "11685": {
       "name": "Kamari Lassiter",
@@ -35959,7 +35959,7 @@
     "11837": {
       "name": "Jaden Davis",
       "position": "DB",
-      "team": null
+      "team": "HOU"
     },
     "2208": {
       "name": "Vinnie Sunseri",
@@ -37654,7 +37654,7 @@
     "11210": {
       "name": "Malik Heath",
       "position": "WR",
-      "team": "WAS"
+      "team": null
     },
     "13808": {
       "name": "Wesley Bailey",
@@ -40059,7 +40059,7 @@
     "11186": {
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "team": null
+      "team": "MIA"
     },
     "11302": {
       "name": "Maalik Hall",
@@ -40184,7 +40184,7 @@
     "13857": {
       "name": "Bryce Phillips",
       "position": "DB",
-      "team": null
+      "team": "TB"
     },
     "6793": {
       "name": "Tristan Wirfs",
@@ -40744,7 +40744,7 @@
     "6928": {
       "name": "Kindle Vildor",
       "position": "DB",
-      "team": "NE"
+      "team": "JAX"
     },
     "3": {
       "name": "David Harris",
@@ -45769,7 +45769,7 @@
     "7727": {
       "name": "Cameron Sample",
       "position": "DE",
-      "team": "IND"
+      "team": null
     },
     "14018": {
       "name": "Jordan Nubin",
@@ -46989,7 +46989,7 @@
     "6529": {
       "name": "Chris Myarick",
       "position": "TE",
-      "team": null
+      "team": "LV"
     },
     "13215": {
       "name": "Kai Kroeger",
@@ -48009,7 +48009,7 @@
     "11350": {
       "name": "Mohamoud Diabate",
       "position": "LB",
-      "team": "GB"
+      "team": null
     },
     "7715": {
       "name": "Cam Bynum",
@@ -52979,7 +52979,7 @@
     "5230": {
       "name": "Michael Badgley",
       "position": "K",
-      "team": "PIT"
+      "team": null
     },
     "12921": {
       "name": "Leander Wiegand",
@@ -55014,7 +55014,7 @@
     "12182": {
       "name": "Miles Battle",
       "position": "CB",
-      "team": null
+      "team": "NO"
     },
     "6148": {
       "name": "Preston Williams",
@@ -57829,7 +57829,7 @@
     "7803": {
       "name": "Trey Hill",
       "position": "C",
-      "team": null
+      "team": "LV"
     },
     "13777": {
       "name": "Ademola Faleye",
@@ -60034,7 +60034,7 @@
     "13719": {
       "name": "Corey Robinson II",
       "position": "OL",
-      "team": null
+      "team": "ARI"
     },
     "11704": {
       "name": "Christian Haynes",
