@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T22:57:11.985314+00:00",
+  "fetched_at": "2027-01-01T03:38:27.584204+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -2959,7 +2959,7 @@
     "13898": {
       "name": "Corey Rucker",
       "position": "WR",
-      "team": null
+      "team": "PHI"
     },
     "13304": {
       "name": "O'Mega Blake",
@@ -8619,7 +8619,7 @@
     "9483": {
       "name": "Zack Kuntz",
       "position": "TE",
-      "team": null
+      "team": "DAL"
     },
     "13342": {
       "name": "John Michael Gyllenborg",
@@ -19789,7 +19789,7 @@
     "12909": {
       "name": "Eli Pancol",
       "position": "WR",
-      "team": null
+      "team": "DAL"
     },
     "7169": {
       "name": "Jace Whittaker",
@@ -20594,7 +20594,7 @@
     "12575": {
       "name": "Seth McLaughlin",
       "position": "OL",
-      "team": "DET"
+      "team": "NO"
     },
     "3553": {
       "name": "Johnny Maxey",
@@ -20674,7 +20674,7 @@
     "13147": {
       "name": "Gus Hartwig",
       "position": "C",
-      "team": null
+      "team": "DET"
     },
     "2030": {
       "name": "Jonathan Dowling",
@@ -23739,7 +23739,7 @@
     "13356": {
       "name": "Trebor Pe\u00f1a",
       "position": "WR",
-      "team": "JAX"
+      "team": null
     },
     "3063": {
       "name": "Jordan Leslie",
@@ -31294,7 +31294,7 @@
     "13313": {
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA"
+      "team": "PHI"
     },
     "6622": {
       "name": "Jacob Thieneman",
@@ -31579,7 +31579,7 @@
     "13904": {
       "name": "Jacob De Jesus",
       "position": "WR",
-      "team": null
+      "team": "SEA"
     },
     "5162": {
       "name": "Reggie Bonnafon",
@@ -45769,7 +45769,7 @@
     "7727": {
       "name": "Cameron Sample",
       "position": "DE",
-      "team": null
+      "team": "LAR"
     },
     "14018": {
       "name": "Jordan Nubin",
@@ -51839,7 +51839,7 @@
     "8756": {
       "name": "Brandon Johnson",
       "position": "WR",
-      "team": "PIT"
+      "team": null
     },
     "8415": {
       "name": "Haggai Ndubuisi",
