@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T03:38:27.584204+00:00",
+  "fetched_at": "2027-01-02T03:39:46.643822+00:00",
   "players": {
     "6462": {
       "name": "Ellis Richardson",
@@ -10499,7 +10499,7 @@
     "5882": {
       "name": "Taylor Rapp",
       "position": "DB",
-      "team": "DEN"
+      "team": null
     },
     "2407": {
       "name": "Daryl Williams",
@@ -17469,7 +17469,7 @@
     "12585": {
       "name": "James Pearce Jr.",
       "position": "DL",
-      "team": "ATL"
+      "team": null
     },
     "1362": {
       "name": "Josh Boyce",
@@ -23739,7 +23739,7 @@
     "13356": {
       "name": "Trebor Pe\u00f1a",
       "position": "WR",
-      "team": null
+      "team": "KC"
     },
     "3063": {
       "name": "Jordan Leslie",
@@ -43149,7 +43149,7 @@
     "3161": {
       "name": "Carson Wentz",
       "position": "QB",
-      "team": "MIN"
+      "team": "NYG"
     },
     "6810": {
       "name": "Andrew Thomas",
@@ -48009,7 +48009,7 @@
     "11350": {
       "name": "Mohamoud Diabate",
       "position": "LB",
-      "team": null
+      "team": "MIA"
     },
     "7715": {
       "name": "Cam Bynum",
@@ -60032,7 +60032,7 @@
       "team": "CHI"
     },
     "13719": {
-      "name": "Corey Robinson II",
+      "name": "Corey Robinson",
       "position": "OL",
       "team": "ARI"
     },
